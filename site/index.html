@@ -129,6 +129,7 @@ section{padding:84px 0;border-top:1px solid var(--line)}
 .venue .mono{color:var(--accent);font-size:11px}
 .badge{font-size:11px;font-weight:600;padding:2px 8px;border-radius:4px;background:var(--accent-soft);color:var(--accent)}
 .badge.w{background:var(--warm-soft);color:var(--warm)}
+.badge.top{background:transparent;border:1px solid var(--warm);color:var(--warm)}
 .pub h3{font-size:21px;font-weight:600;line-height:1.3;margin-bottom:8px}
 .pub h3 a:hover{color:var(--accent)}
 .authors{font-size:14px;color:var(--muted);margin-bottom:10px}
@@ -339,13 +340,12 @@ if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then
   <article class="pub reveal">
     <a class="th" href="assets/papers/Lee_TMM2026_M2Depth.pdf" target="_blank" rel="noopener"><img src="assets/m2depth.jpg" alt="M2Depth comparison of depth maps and 3D reconstructions" loading="lazy" style="object-fit:contain"></a>
     <div>
-      <div class="venue"><span class="mono">IEEE TMM 2026 · Journal</span><span class="badge" data-ko="게재 확정">Accepted</span></div>
+      <div class="venue"><span class="mono">IEEE TMM 2026 · Journal</span><span class="badge" data-ko="게재 확정">Accepted</span><span class="badge top">Top-tier</span></div>
       <h3><a href="assets/papers/Lee_TMM2026_M2Depth.pdf" target="_blank" rel="noopener">M2Depth: Unifying Monocular Depth Foundation Priors with Multi-View Stereo</a></h3>
       <div class="authors">Byeonggwon Lee, <b>Sanggi Lee</b>, Siwoo Lee, Khang Truong Giang, Soohwan Song<sup>†</sup></div>
       <p data-ko="깊이 파운데이션 모델(DFM)과 cascade MVS를 양방향으로 결합해 서로의 약점을 보완하는 프레임워크입니다. MVS 깊이로 단안 예측의 스케일 모호성을 해소하고, 단안 깊이로 MVS 결과의 구조적 완성도와 세부 표현을 높였습니다.">A framework that tightly couples a depth foundation model with a cascade MVS pipeline through bidirectional mutual refinement: MVS depth resolves the scale ambiguity of monocular priors, while monocular depth improves the structural completeness and fine detail of MVS — with prior-guided cost volume refinement for local geometric consistency.</p>
       <div class="plinks">
         <a class="u" href="assets/papers/Lee_TMM2026_M2Depth.pdf" target="_blank" rel="noopener" data-ko="논문 ↗">Paper ↗</a>
-        <a class="u" href="assets/papers/Lee_TMM2026_M2Depth_Supp.pdf" target="_blank" rel="noopener" data-ko="보충 자료 ↗">Supplementary ↗</a>
       </div>
     </div>
   </article>
@@ -364,7 +364,7 @@ if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then
   <article class="pub reveal">
     <a class="th" href="https://lsk1233.github.io/explore-then-exploit/"><img src="https://lsk1233.github.io/explore-then-exploit/static/images/teaser.png" alt="Explore-then-exploit teaser: initial coverage path and return re-scanning path" loading="lazy"></a>
     <div>
-      <div class="venue"><span class="mono">IROS 2026 · Conference</span><span class="badge" data-ko="게재">Published</span></div>
+      <div class="venue"><span class="mono">IROS 2026 · Conference</span><span class="badge" data-ko="게재">Published</span><span class="badge top">Top-tier</span></div>
       <h3><a href="https://lsk1233.github.io/explore-then-exploit/">Online Explore-Then-Exploit UAV Scanning with Budgeted Return Re-Scanning</a></h3>
       <div class="authors"><b>Sanggi Lee</b>, Inseong Choi, Soohwan Song<sup>†</sup></div>
       <p data-ko="초기 스캔과 부족한 영역의 재스캔을 한 번의 비행 안에서 끝냅니다. 나가는 비행 중에 촬영 이미지를 처리해 덜 찍힌 영역을 찾고, 섹터 단위 예산 경로 계획과 ALNS 최적화로 복귀 경로를 만들어 같은 이동 예산에서 복원 완성도를 높였습니다.">Completes initial scanning and targeted re-scanning within a single flight. Captured images are processed during outbound flight to detect under-scanned regions, and the return path is optimized with sector-level budgeted routing and ALNS refinement — improving reconstruction completeness under identical travel budgets.</p>
